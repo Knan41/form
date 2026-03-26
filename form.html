@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<style>
+    #file{
+        width: 60px;
+    }
+    .container{
+        display: flex;
+        justify-content: space-between;
+    }
+    form{
+        width: 600px;height: 700;
+        background-color: gray;
+    }
+</style>
+<body>
+    <form method="get">
+    <div>
+        <label for="name">Name:</label><br>
+        <input style="resize: none;" id="name" type="text" placeholder="name" name="name" required>
+    </div><br>
+    <div> <br>
+        <label for="surname">surname:</label><br>
+        <input type="surname" id="surname" placeholder="surname" name="surname" required>
+    </div><br>
+    <div> <br>
+        <label for="pw">Password:</label><br>
+        <input type="password" id="pw" placeholder="password" name="password" required>
+    </div><br>
+    <div > <br>
+        <label for="email">email:</label><br>
+        <input type="email" id="email" placeholder="email" name="email" required>
+    </div><br>
+    <div> <br> 
+        <label for="number">number:</label><br>
+        <input type="number" id="number" placeholder="number" name="number" required>
+    </div><br>
+    <div> <br>
+        <label for="date"> date:</label><br>
+        <input type="datetime-local" id="date" placeholder="date" name="date" required>
+    </div><br>
+    <div> <br>
+        <label for="file">file:</label><br>
+        <input type="file" id="file" placeholder="file" name="file" required>
+    </div>
+        <!-- <input id="file" width="40" type="image" src="https://www.freeiconspng.com/uploads/submit-button-png-9.png"> -->
+        
+        
+        <!-- <button><img src="https://www.freeiconspng.com/uploads/submit-button-png-9.png" alt="submit"></button> -->
+        <br>
+        <div><br> <b>choose your skills</b></div> 
+        <input type="checkbox" name="skill" value="musiqi oxumaq"> <span>musiqi oxumaq</span> 
+        <input type="checkbox" name="skill" value="gitar ifa etmek"> <span>gitar ifa etmek</span> 
+        <input type="checkbox" checked name="skill" value="komanda ile islemek"> <span>komanda ile islemek</span> 
+        <br> <br>
+        <div><b>choose your gender</b></div>
+        <input type="radio" name="gender" value="male"> <span>male</span>
+        <input type="radio" name="gender" value="female"> <span>female</span>
+        <br><br>
+        <label for="search">search:</label><br>
+        <input id="search" type="search"><br> <br>
+        <label for="mes">Messages</label> <br>
+        <textarea style="resize: none;" placeholder="Messages" name="messages" id="mess"></textarea>
+      <br> <br>
+        <select name="ixtisas" id="" multiple>
+            <!-- <option  value="">ixtisas secin</option>
+            <option value="insaat">insaat</option>
+            <option value="elekrik">elektrik</option> -->
+            <optgroup label="Azerbaijan">
+                <option value="baku">baku</option>
+                <option value="Agdam">Agdam</option>
+            </optgroup>
+            <optgroup label="Germany">
+                <option value="Berlin">Berlin</option>
+                <option value="frankfurt">Frankfurt</option>
+                <option value="kohn">kohn</option>
+            </optgroup>
+        </select>
+         <input type="reset"> 
+         <button type="submit">submit</button>
+    </form> 
+    
+</body>
+</html>
